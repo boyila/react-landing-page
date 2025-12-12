@@ -15,6 +15,124 @@
 6. [Available Scripts](#available-scripts)
 7. [Customization Guide](#customization-guide)
 8. [Deployment](#deployment)
+2. [Non-Technical Explanation (For Everyone!)](#non-technical-explanation-for-everyone)
+---
+
+## 🤔 Non-Technical Explanation (For Everyone!)
+
+Don't understand technical terms? No problem! Here's what we're doing in simple language:
+
+### The Problem We Solved
+
+Traditionally, if you wanted a website:
+1. You'd hire a developer ($$$)
+2. They'd type code for weeks
+3. You'd wait forever
+4. It would cost thousands of dollars
+
+**We did it differently** - and for FREE!
+
+### What is All This Tech Stuff?
+
+#### **ACLI (Atlassian Command Line Interface)**
+Think of ACLI like a **walkie-talkie for your computer**. Instead of clicking buttons in Atlassian's services, you talk to your computer through a text interface. It's faster and more powerful. That's all it is - a way to communicate with your computer using text commands.
+
+#### **Rovo Dev (The AI Assistant)**
+Rovo Dev is like having a **super-smart robot developer** that works for you. Instead of coding manually (typing hundreds of lines), you just **tell the robot what you want** and it writes the code for you.
+
+**Example:**
+- Traditional: Developer writes 500 lines of code manually → Takes weeks
+- Our way: You tell Rovo Dev "Make me a landing page" → Done in minutes! ✨
+
+#### **GitHub (Your Project Safe)**
+GitHub is like a **cloud storage for programmers**. Think of it like Google Drive or Dropbox, but specifically for code.
+
+**Why we use it:**
+- Saves your code (backup)
+- Shows your work to others
+- Easy to manage versions (undo changes if needed)
+- Other developers can see what you built
+
+#### **Vercel (Your Website Host)**
+Vercel is like **renting a space on the internet** where your website lives. Without Vercel:
+- Your website only works on YOUR computer
+- Nobody else can see it
+- Your computer has to stay on 24/7
+
+With Vercel:
+- Your website lives on their powerful servers
+- Anyone can visit it from anywhere
+- It's always online (24/7)
+- It's completely free for beginners!
+
+### The Whole Process in Simple Steps
+
+**Step 1: Install ACLI**
+- This is like installing a telephone in your house so you can call the robot.
+
+**Step 2: Create API Token**
+- This is like getting a password to prove you own the account (security lock).
+
+**Step 3: Tell the Robot What You Want**
+- You: "Make me a landing page with a hero section and contact form"
+- Robot: "Done! Here's your website!"
+
+**Step 4: Save to GitHub**
+- You copy your website code from your computer to GitHub's safe storage.
+- It's like uploading files to cloud storage.
+
+**Step 5: Deploy to Vercel**
+- You tell Vercel "Use this code and make it live on the internet!"
+- Vercel does the rest automatically.
+
+**Step 6: Share with the World**
+- Your website now has a public link anyone can visit!
+
+### What Makes This So Special?
+
+**Traditional Way:**
+```
+Idea → Hire Developer ($5000+) → Wait Weeks → Get Website
+```
+
+**Our AI Way:**
+```
+Idea → Tell Rovo Dev → 5 minutes → Live Website → $0 spent!
+```
+
+### Real Numbers
+
+| What You Did | Old Way | Our Way |
+|---|---|---|
+| Time to build | 4-8 weeks | 1 hour |
+| Cost | $5,000-$15,000 | $0 |
+| Code quality | Variable | Professional |
+| Deploy online | Complex | 1 click |
+
+### The Magic Behind the Scenes
+
+1. **You use ACLI** to talk to the AI
+2. **AI (Rovo Dev)** generates professional code
+3. **Your code** goes to GitHub (safe storage)
+4. **Vercel** automatically builds and uploads it
+5. **Your website** is now live on the internet!
+
+All of this happens while you watch. It's like magic, but it's actually AI doing the work that used to take developers weeks!
+
+### Why Should You Care?
+
+✅ **You can build websites without coding knowledge**  
+✅ **It's completely free**  
+✅ **It takes hours, not weeks**  
+✅ **The quality is professional**  
+✅ **You own the code**  
+✅ **You can modify it anytime**  
+
+### The Bottom Line
+
+We used AI to build a professional website in a fraction of the time and cost. Your website is now live on the internet, saved safely on GitHub, and can be updated with just a few commands.
+
+**That's the power of modern AI development!**
 
 ---
 
@@ -365,3 +483,4 @@ Edit `src/components/Navbar.jsx` to add/remove menu items
 Built faster with Atlassian's AI coding agent instead of writing code manually.
 
 **Next project? Follow this guide again!**
+
